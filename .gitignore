@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Report build (not part of the submission)
+report/build_report.py
+report/report.fodt
+
+# Not part of the submission
+1-s2.0-S0378778815304357-main.pdf
+Assignment_PhD_position_3924.pdf
+NOTES.md
+report/task4_note_draft.md
+data/clean/
+results/
